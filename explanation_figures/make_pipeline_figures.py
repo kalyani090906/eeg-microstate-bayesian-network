@@ -1,6 +1,6 @@
 """
 make_pipeline_figures.py - pictures and real numbers that explain EEG -> GFP -> peaks -> maps -> labels.
-(Explanation material for the project walkthrough. Reads the project data and model, changes nothing there.)
+(Explanation material, not project results. Reads the project data and model, changes nothing there.)
 
 Figures in figures/ (subject h01, a short stretch of its recording):
   pipeline_fig1_filter.png   one electrode before and after the 2-20 Hz filter
@@ -11,7 +11,7 @@ Table:
   numbers_per_subject.csv   samples, minutes, GFP peaks, peaks per second, time between peaks,
                             for every subject (filtered and unfiltered)
 
-Run (from MLproject):  eeg_env\\Scripts\\python.exe project_walkthrough\\make_pipeline_figures.py
+Run (from MLproject):  eeg_env\\Scripts\\python.exe explanation_figures\\make_pipeline_figures.py
 """
 
 # ---------------- settings (change only here) ----------------

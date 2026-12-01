@@ -1,13 +1,13 @@
 """
-make_walkthrough_figures.py - the extra explainer figures for the project walkthrough (not project results).
+make_walkthrough_figures.py - extra figures that explain the pipeline step by step (not project results).
 
 Uses the project's own modules (MLproject/scripts), so every figure shows exactly what the
 pipeline does. Subject h01 is used as the example (any subject would do). Also copies the
 8 pictures out of the executed toy notebook (notebooks/toy_gfp_demo.ipynb).
 
-Writes: project_walkthrough/figures/*.png
+Writes: explanation_figures/figures/*.png
 
-Run (from MLproject):  eeg_env\\Scripts\\python.exe project_walkthrough\\make_walkthrough_figures.py
+Run (from MLproject):  eeg_env\\Scripts\\python.exe explanation_figures\\make_walkthrough_figures.py
 """
 
 # ---------------- settings (change only here) ----------------

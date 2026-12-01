@@ -1,5 +1,5 @@
 """
-make_fold_and_matrix_numbers.py - two sets of numbers for the project walkthrough (asked by the faculty).
+make_fold_and_matrix_numbers.py - two sets of numbers that explain the results (asked by the faculty).
 
   1. The train/test split fold by fold for the main model (L1 selection + logistic regression,
      maps refitted in each fold): who is tested, how many HC / SC are in training, the training
@@ -12,7 +12,7 @@ make_fold_and_matrix_numbers.py - two sets of numbers for the project walkthroug
 Writes: figures/data_matrix.png, fold_by_fold_with_s14.csv, fold_by_fold_without_s14.csv,
         matrix_numbers_h01.csv
 
-Run (from MLproject):  eeg_env\\Scripts\\python.exe project_walkthrough\\make_fold_and_matrix_numbers.py
+Run (from MLproject):  eeg_env\\Scripts\\python.exe explanation_figures\\make_fold_and_matrix_numbers.py
 """
 
 # ---------------- settings (change only here) ----------------
