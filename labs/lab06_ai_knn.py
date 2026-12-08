@@ -1,6 +1,5 @@
 """
 Lab 6 A1 - the AI-generated kNN (from ML-Lab-Assignments/Lab-06/A1.py), run on the project data.
-GenAI tool used: <write the tool you used in Lab 6, e.g. ChatGPT>
 
 Changes from the original, and why:
   - The dataset path now points to outputs/features_final_16.csv (the old eeg_features.csv was

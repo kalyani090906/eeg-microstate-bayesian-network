@@ -1,6 +1,5 @@
 """
 Lab 4 A2: unit tests for the Lab 3 (own) and Lab 4 (AI-tool) functions.
-GenAI tool used to generate these test cases: Claude (Anthropic).
 
 Run:  eeg_env\\Scripts\\python.exe labs\\lab04_a2_unit_tests.py
 """

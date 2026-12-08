@@ -4,9 +4,6 @@ A2 - Unit Tests for KNN Implementations
 Tests both:
 1. Previous Lab KNN implementation -> lab05_knn.py
 2. AI-generated KNN implementation  -> lab06_ai_knn.py
-
-AI tool used:
-ChatGPT - used to generate the unit test cases.
 """
 
 import unittest

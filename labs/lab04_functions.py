@@ -1,6 +1,5 @@
 """
 Lab 4 - the AI-tool versions of the Lab 3 functions (from ML-Lab-Assignments/Lab-04).
-GenAI tool used for these functions: <write the tool you used in Lab 4, e.g. ChatGPT>
 
 Changes from the original, and why:
   - A8-A9: the original compared our std (divides by n) with pandas .std() (divides by n-1),
