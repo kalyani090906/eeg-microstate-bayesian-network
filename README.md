@@ -1,6 +1,6 @@
 # Bayesian network modelling of EEG microstate transitions for schizophrenia
 
-Course project, 23CSE301 (Machine Learning). Resting-state EEG from 14 patients with
+Course project,  (Machine Learning). Resting-state EEG from 14 patients with
 schizophrenia and 14 healthy controls is turned into a sequence of four recurring scalp
 patterns (microstates A–D). Each person is then described by how long each state lasts, how
 often it appears and how it switches to the next one. These features, and embeddings from a
